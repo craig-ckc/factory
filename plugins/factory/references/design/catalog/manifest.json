@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "project": "Taste Skill",
+  "repository": "https://github.com/Leonxlnx/taste-skill",
+  "commit": "12af471f627f866411b4bd785b19646d3672784c",
+  "license": "MIT",
+  "license_file": "../../../third-party/taste-LICENSE.txt",
+  "normalization": [
+    "Factory typed reference adaptation; source IDs and positive visual grammar preserved.",
+    "Normalized names and palette roles; removed detector allow lists and executable font-link markup.",
+    "Separated source-reported scores, historical notes and upstream house patterns from acceptance policy.",
+    "Added factory_family grouping as a retrieval aid, not a source taxonomy.",
+    "No fonts, website imagery, upstream runtime scripts or executables are included."
+  ],
+  "source_files": {
+    "directions.json": {
+      "path": "skills/taste-skill/library/directions.json",
+      "sha256": "d71e3824af33a92d9e1ca543e17f80baa5b7a30c815df5125cfe3300a14892c1"
+    },
+    "type.json": {
+      "path": "skills/taste-skill/library/type.json",
+      "sha256": "dbabf41a468775cf6cc5ea5f3c898b0663293822e167b72b02feba1ef03ebf37"
+    },
+    "palettes.json": {
+      "path": "skills/taste-skill/library/palettes.json",
+      "sha256": "a14be9f45baba848c53436f4aa44eb4f1925ad3e232c5d1dcddf4f565661a525"
+    },
+    "heroes.json": {
+      "path": "skills/taste-skill/library/heroes.json",
+      "sha256": "98d5e01104412a5fb27936f9c686f3bc0a5f76ce0793186d3de46b982c65b172"
+    },
+    "sections.json": {
+      "path": "skills/taste-skill/library/sections.json",
+      "sha256": "7c2c8a470a22501176948661f803434db8c542a511281752c717252de80c1ad8"
+    },
+    "sites.json": {
+      "path": "skills/taste-skill/library/sites.json",
+      "sha256": "a2bc4d0cff8ebff481f0dfd4879c106d5e1e16cb3122f9ab3702184a5e1f3502"
+    },
+    "app.json": {
+      "path": "skills/taste-skill/library/app.json",
+      "sha256": "3678ccbe1e8d05feff6d4f07fa16a0d610aefeea5e697e842a876713ba763cf5"
+    }
+  },
+  "datasets": {
+    "directions": {
+      "file": "directions.json",
+      "records": 20,
+      "sha256": "8f3936486e1440b1043479723680804d26b0f9a0b603918cb4806df8c55c7c6d",
+      "source_file": "directions.json",
+      "canonical_sha256": "0e455d4a22d2bc1590d2528292951b8494a267485c6b650efbcb36778680866c"
+    },
+    "types": {
+      "file": "types.json",
+      "records": 44,
+      "sha256": "85c38279ba7274d610003e74eda7bab4d34d283bd984469d0d59d8551d37b30f",
+      "source_file": "type.json",
+      "canonical_sha256": "d90b6e15253f8a66f1547c8e750404b6f3679ab552e8131c1b348e7437ab0ceb"
+    },
+    "palettes": {
+      "file": "palettes.json",
+      "records": 56,
+      "sha256": "5d6b310c2b00c5e3e08d726dcc72d180d5659ce1aae50bf32739d7b8ca325339",
+      "source_file": "palettes.json",
+      "canonical_sha256": "c55dd419a10921b03c4632b7137b6a48930baf542bfb25bb10b19d5f6a36d6ae"
+    },
+    "heroes": {
+      "file": "heroes.json",
+      "records": 58,
+      "sha256": "6c61875a82f1d1b66c0ee509ea0b5efe9b6e38b7a23e5ad236345c68a794620a",
+      "source_file": "heroes.json",
+      "canonical_sha256": "b86c82cc94d54209235cba51254ebe2db87deece03e72fde17f9157d90fb019a"
+    },
+    "sections": {
+      "file": "sections.json",
+      "records": 185,
+      "sha256": "17ec9cb72e28422fc2ceea6004698e2a779e50928fd723d1c0161ed124688f2d",
+      "source_file": "sections.json",
+      "canonical_sha256": "43bfdb93affff1b4e26d2c0977cf1c9f9a8adda6bd0e0f0553479b7f1794d23b"
+    },
+    "sites": {
+      "file": "sites.json",
+      "records": 202,
+      "sha256": "50a9091d08e3eae92465a315dc21dfc13584d58c134b6f71703b0a087f090c4b",
+      "source_file": "sites.json",
+      "canonical_sha256": "5c308f34c1b433a2242bf8b3ba28054f981fb6ed9ceceeaf7e1bd5ba229a7d09"
+    },
+    "app-styles": {
+      "file": "app-styles.json",
+      "records": 7,
+      "sha256": "dbb5cd5d2aa312a821eb3e410dfde9be7a58016781bada50c0aeaa907b575226",
+      "source_file": "app.json",
+      "canonical_sha256": "04a9e7e1ce51b7995fea64ee5a91fe9c4a0a37293545e6fc1bffddc79ba2eaf8"
+    },
+    "app-shells": {
+      "file": "app-shells.json",
+      "records": 5,
+      "sha256": "8de81ccbb382feb74ee8f58fbef9e394dd5a1e6c5ca8dea2b501c8f4898c5dce",
+      "source_file": "app.json",
+      "canonical_sha256": "640718a0c4ad39143c892525ccc11019e2695645a1f72de509e746cf44984a2c"
+    },
+    "app-patterns": {
+      "file": "app-patterns.json",
+      "records": 25,
+      "sha256": "b97213f915c93464b3b604c42c994f89a7ae95acc915d6d6f21e75a133e1516a",
+      "source_file": "app.json",
+      "canonical_sha256": "07dde5df1c2443a8c6b792c36962b8fa32d5da3d99bfa047b66ae3e39cfa3010"
+    },
+    "app-kinds": {
+      "file": "app-kinds.json",
+      "records": 13,
+      "sha256": "729c4da5fc66254127fff20940d0aabd2458c3859a106ea2e5b387404435fbc7",
+      "source_file": "app.json",
+      "canonical_sha256": "63df5c5c08eff4a402ce1123eacd7b1b9ab30ac8b72ed4a622fcb9bf3ced7c12"
+    }
+  },
+  "unresolved_references": [
+    {
+      "kind": "directions",
+      "id": "contact-sheet",
+      "field": "source_site_ids",
+      "target_kind": "sites",
+      "target_id": "opl-gunes-atakan-peksen"
+    },
+    {
+      "kind": "directions",
+      "id": "one-motif",
+      "field": "source_site_ids",
+      "target_kind": "sites",
+      "target_id": "opl-boaxt"
+    },
+    {
+      "kind": "directions",
+      "id": "product-performs",
+      "field": "source_site_ids",
+      "target_kind": "sites",
+      "target_id": "opl-kontu"
+    },
+    {
+      "kind": "directions",
+      "id": "quiet-instrument",
+      "field": "source_site_ids",
+      "target_kind": "sites",
+      "target_id": "opl-bueno-fyi"
+    },
+    {
+      "kind": "directions",
+      "id": "split-stage",
+      "field": "source_site_ids",
+      "target_kind": "sites",
+      "target_id": "opl-devonshire"
+    },
+    {
+      "kind": "directions",
+      "id": "type-only-statement",
+      "field": "source_site_ids",
+      "target_kind": "sites",
+      "target_id": "opl-statements"
+    }
+  ],
+  "integrity": "Packaged canonical_sha256 hashes parsed JSON with UTF-8, sorted keys, compact separators and ensure_ascii=False; it is insensitive to checkout whitespace/line endings. sha256 retains authored distribution bytes as provenance. Source-file sha256 values describe original pinned upstream bytes and are never reconstructed from this adaptation."
+}

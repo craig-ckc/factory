@@ -48,13 +48,15 @@ Select a focal element and supporting hierarchy. Use size, contrast, position, g
 
 ## Calibrate and choose
 
-For foundational choices, inspect a few suitable references when available: strong neighboring product surfaces, approved designs, platform guidance, or relevant external work. Match the use context as well as the appearance. Extract a transferable principle and its boundary, such as stable filter placement in a frequent-use queue; copying a screenshot's colors and shapes is not analysis. References must not override explicit user direction.
+For open new or replacement foundations, follow [Art direction](art-direction.md): inventory the subject and category prior, inspect strong actual references, use positive catalogue knowledge, and render three materially different viable candidates before choosing. Compare the same lead/task content, one hard continuation, and a credible phone composition. A first confident default, a mood board, or three palettes on the same structure is insufficient. A settled extension inherits its language and needs no identity round.
+
+Match references to the use context as well as the appearance. Extract a transferable standard and its boundary, such as stable filter placement in a frequent-use queue or a specimen's scale against practical details. Record what was actually inspected; copying a screenshot's colors and shapes is not analysis. References and catalogue entries do not override explicit user direction or provide verified assets and product facts.
 
 State a concrete design thesis. For example: “The review queue leads with the decisions waiting on this operator; aligned rows support comparison, ownership remains visible, and exception color marks only work requiring attention.” This is more implementable than “clean enterprise UI.” A workshop page might instead organize around the actual stages of repairing a book and show the work at each stage.
 
 For expressive identity, test whether replacing the name with a competitor leaves the concept unchanged. If so, look for specific materials, evidence, output, place, or working behavior. For operational software, product specificity can come from its data and decisions; do not force an ornamental signature onto a useful standard pattern.
 
-When materially different structures or interactions remain plausible, compare a small number of realistic alternatives. Vary the task path, topology, density, or focal hierarchy, not only colors. Use the same content and surrounding context. Choose from evidence and tradeoffs; do not generate options merely to demonstrate effort.
+Select autonomously from the brief and rendered tradeoffs unless the user is choosing. When showing choices, show actual visuals. The selected study plus its compact grammar—primary topology, type character/scale, palette coverage, material/media, density/rhythm, and controls/states—becomes the builder's authority. Do not preserve an incumbent look inside an authorized replacement merely because its implementation is convenient.
 
 ## Handoff and critique
 
@@ -63,10 +65,10 @@ Record the smallest useful handoff in the existing task/specification:
 - Actor, context, primary question/task, and outcome.
 - Authority and preserve/change boundary; established components and patterns to use.
 - Content/flow and composition: what leads, what supports, what is disclosed, and why.
-- Visual and interaction decisions: type roles, density, palette/surface language, media, and feedback, with relevant tokens or source references.
+- Selected studies and their visual grammar: topology, type character/scale, palette coverage, material/media, density/rhythm, and controls/states, with actual values or authoritative tokens.
 - Important states, adaptation, constraints, and unresolved choices a builder must not invent.
 - How the rendered result and actual behavior will demonstrate the direction.
 
-Judge an early realistic render. At a glance or thumbnail size, do the intended priorities survive? Through the actual path, does the interface behave as the direction promises? Check source fidelity where required, product fit, content honesty, cohesion, accessibility, and useful detail. Fix the concept or structure when it is wrong; polishing its shadows will not solve it.
+Judge an early realistic render against the selected study. At a glance or thumbnail size, do the intended priorities survive? Through the actual path, does the interface behave as the direction promises? Check source fidelity where required, product fit, content honesty, cohesion, accessibility, and useful detail. A failed premise requires REBUILD, not a succession of local polish fixes. User rejection reopens the direction and acceptance even after a builder reports PASS.
 
 See [Layout](layout.md), [Interaction](interaction.md), and [Responsive behavior](responsive.md) for the decisions beneath the direction. [Source provenance](sources.md) records the adapted practitioner material.

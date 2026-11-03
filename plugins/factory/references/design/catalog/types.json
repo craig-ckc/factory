@@ -1,0 +1,2411 @@
+{
+  "schema_version": 1,
+  "kind": "types",
+  "role": "Candidate type pairings, role settings and scale recipes",
+  "eligible_modes": [
+    "operate",
+    "persuade",
+    "read",
+    "experience"
+  ],
+  "usage": {
+    "authority": "Candidate/reference material. User intent, binding constraints and authoritative project design outrank this catalogue. Selected grammar is a deliberate option to realize and test, not a global rule.",
+    "values": "Geometry, style conditions and numeric recipes belong to the candidate and its source context. Source-reported scores, local pitfalls and historical notes are not global acceptance criteria.",
+    "pointers": "Site/font URLs are unverified discovery pointers. Inspect actual references and verify availability and reuse rights before use. No linked asset rights are conveyed.",
+    "runtime": "Motion IDs and upstream implementation names describe source examples; Factory does not provide those upstream APIs or execute these records."
+  },
+  "source": {
+    "project": "Taste Skill",
+    "repository": "https://github.com/Leonxlnx/taste-skill",
+    "commit": "12af471f627f866411b4bd785b19646d3672784c",
+    "file": "skills/taste-skill/library/type.json",
+    "sha256": "dbabf41a468775cf6cc5ea5f3c898b0663293822e167b72b02feba1ef03ebf37",
+    "license": "MIT"
+  },
+  "records": [
+    {
+      "id": "albert-sans-semibold",
+      "name": "Albert Sans",
+      "type_class": "geometric",
+      "display_font": {
+        "family": "Albert Sans",
+        "weights": [
+          600
+        ],
+        "italic": false,
+        "settings": "weight 600 · tracking -0.035em · leading 1.0 · sentence case",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Albert Sans",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A geometric grotesque with Scandinavian restraint: round letters, even colour, nothing decorative. Suits logistics, health, property and corporate sites that need to look clear and dependable.",
+      "source_comparisons": [
+        "BT Steinhart",
+        "TT Norms Pro",
+        "Objektiv"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-united-carriers",
+        "aww-likova"
+      ]
+    },
+    {
+      "id": "anton-work",
+      "name": "Anton / Work Sans",
+      "type_class": "condensed-heavy",
+      "display_font": {
+        "family": "Anton",
+        "weights": [
+          400
+        ],
+        "italic": false,
+        "settings": "weight 400 (single heavy cut) · tracking -0.01em · leading 0.86 · uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Work+Sans:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Work Sans",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": false,
+        "settings": "400 for body, 600 for links and short emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Work+Sans:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "Compressed heavy capitals stacked tight, with a neutral grotesque kept small beneath. Suits fashion drops, sport, nightlife and any page built as a poster.",
+      "source_comparisons": [
+        "Druk",
+        "Thunder",
+        "Acme Gothic"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Work+Sans:wght@400;600&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-serotoninn",
+        "opl-juggle",
+        "opl-lorenzo-bocchi-photography"
+      ]
+    },
+    {
+      "id": "archivo-compressed",
+      "name": "Archivo",
+      "type_class": "condensed-heavy",
+      "display_font": {
+        "family": "Archivo",
+        "weights": [
+          800
+        ],
+        "italic": false,
+        "settings": "weight 800 at font-stretch 62% (load the wdth axis and use its narrowest setting) · tracking -0.01em · leading 0.86 · uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Archivo",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "normal width · 400 for body, 500 for buttons and emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "One variable family pushed to its narrowest, heaviest setting for headlines and relaxed to normal width for text, so display and body share a skeleton. Suits sportswear, campaigns and fintech pages that speak in capitals.",
+      "source_comparisons": [
+        "Helvetica Now Display Condensed"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-decathlon-yestalgia",
+        "opl-uglycash",
+        "opl-juggle"
+      ]
+    },
+    {
+      "id": "archivo-regular",
+      "name": "Archivo",
+      "type_class": "grotesk-light",
+      "display_font": {
+        "family": "Archivo",
+        "weights": [
+          400
+        ],
+        "italic": false,
+        "settings": "weight 400 · tracking -0.02em · leading 1.0 · sentence case; never bold, inactive items fade to grey",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Archivo",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": false,
+        "settings": "400 for body, 600 for buttons and short emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A sturdy grotesque kept at regular weight even at 88px, so the page reads as composed rather than loud. Suits finance, infrastructure and research pages that need to look sober and current.",
+      "source_comparisons": [
+        "Scto Grotesk A",
+        "Cash Sans"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-sharplink",
+        "opl-plastic",
+        "opl-lovably",
+        "opl-berd"
+      ]
+    },
+    {
+      "id": "barlow-condensed",
+      "name": "Barlow Condensed / Barlow",
+      "type_class": "condensed-heavy",
+      "display_font": {
+        "family": "Barlow Condensed",
+        "weights": [
+          700
+        ],
+        "italic": false,
+        "settings": "weight 700 · tracking -0.02em · leading 0.9 · uppercase for statements, mixed case for item titles",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Barlow",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "Road-sign condensed type with squared curves, bold but not compressed into a wall, with its normal-width sibling for text. Suits logistics, motorsport, hardware and directories with many short titles.",
+      "source_comparisons": [
+        "FF DIN Condensed",
+        "Helvetica Now Display Condensed"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-julien-calot",
+        "opl-medium-rare",
+        "opl-uglycash"
+      ]
+    },
+    {
+      "id": "bebas-garamond",
+      "name": "Bebas Neue / EB Garamond",
+      "type_class": "condensed-heavy",
+      "display_font": {
+        "family": "Bebas Neue",
+        "weights": [
+          400
+        ],
+        "italic": false,
+        "settings": "weight 400 (single cut, capitals only) · tracking -0.02em, tightening to -0.06em above 15vw · leading 0.85 · uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "EB Garamond",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": true,
+        "settings": "leading 1.45 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "Huge condensed capitals against a light old-style serif with italics: an industrial voice and a literary one, with a twenty-fold size gap between them. Suits crafted physical products, spirits, outdoor goods and hospitality.",
+      "source_comparisons": [
+        "Founders Grotesk Condensed",
+        "Cardinal Classic Long",
+        "Signifier"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-longbow",
+        "aww-white-desert",
+        "aww-mosbys-files"
+      ]
+    },
+    {
+      "id": "besley-franklin",
+      "name": "Besley / Libre Franklin",
+      "type_class": "slab",
+      "display_font": {
+        "family": "Besley",
+        "weights": [
+          800
+        ],
+        "italic": false,
+        "settings": "weight 800 · tracking -0.02em · leading 0.95 · sentence case or uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Besley:wght@800&family=Libre+Franklin:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Libre Franklin",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": false,
+        "settings": "400 for body, 600 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Besley:wght@800&family=Libre+Franklin:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A fat Clarendon with ball terminals and bracketed slabs over a plain gothic, the look of a nineteenth-century bill poster. Suits breweries, barbers, markets, fairs and heritage goods.",
+      "source_comparisons": [
+        "FS Kim",
+        "Museo Slab"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Besley:wght@800&family=Libre+Franklin:wght@400;600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-applied-imagination",
+        "opl-justin-lerner"
+      ]
+    },
+    {
+      "id": "big-shoulders-public",
+      "name": "Big Shoulders / Public Sans",
+      "type_class": "condensed-heavy",
+      "display_font": {
+        "family": "Big Shoulders",
+        "weights": [
+          800
+        ],
+        "italic": false,
+        "settings": "weight 800 · tracking -0.005em · leading 0.88 · uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800&family=Public+Sans:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Public Sans",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": false,
+        "settings": "400 for body, 600 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800&family=Public+Sans:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "A tall American gothic taken from city signage, blunt and civic, over a plain public-service sans. Suits culture indexes, community projects, bars, sport clubs and local campaigns.",
+      "source_comparisons": [
+        "Founders Grotesk Condensed",
+        "PP Neue York",
+        "Knockout"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800&family=Public+Sans:wght@400;600&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-mosbys-files",
+        "opl-the-sapphic-bar-index",
+        "opl-the-deep-end",
+        "aww-colonia-zacamil"
+      ]
+    },
+    {
+      "id": "bodoni-jost",
+      "name": "Bodoni Moda / Jost",
+      "type_class": "serif-display",
+      "display_font": {
+        "family": "Bodoni Moda",
+        "weights": [
+          500
+        ],
+        "italic": true,
+        "settings": "weight 500 with optical sizing on · tracking -0.02em · leading 0.95 · uppercase or sentence case; italic for a whole line, never for one word",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&family=Jost:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Jost",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.6 · tracking 0.01em",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&family=Jost:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A true didone with hairline serifs and vertical stress over a light geometric sans, the classic fashion-magazine pairing. Suits luxury property, jewellery, fragrance and fashion.",
+      "source_comparisons": [
+        "TT Ramillas",
+        "Freight Big"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&family=Jost:wght@400;500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-sobha-privy-collection",
+        "opl-april-leihuanani-evangelista"
+      ]
+    },
+    {
+      "id": "boska-roman-italic",
+      "name": "Boska",
+      "type_class": "serif-display",
+      "display_font": {
+        "family": "Boska",
+        "slug": "boska",
+        "weights": [
+          400
+        ],
+        "italic": true,
+        "settings": "weight 400 · tracking -0.02em · leading 0.95 · roman capitals for the main words with lowercase italic for the connecting words at the same size, or sentence case throughout; centred lines work",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=boska@400,401,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Boska",
+        "slug": "boska",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": true,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0.005em",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=boska@400,401,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A high-contrast serif with pointed serifs and a lively italic, used roman and italic together at one size. Suits perfume, jewellery, lodges, weddings and other occasions for ceremony.",
+      "source_comparisons": [
+        "Louize Display",
+        "PP Pangaia"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=boska@400,401,500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-vero-new-york",
+        "opl-eagles-nest",
+        "opl-sarah-matt-wedding"
+      ]
+    },
+    {
+      "id": "bricolage-contrast",
+      "name": "Bricolage Grotesque",
+      "type_class": "grotesk-tight",
+      "display_font": {
+        "family": "Bricolage Grotesque",
+        "weights": [
+          600
+        ],
+        "italic": false,
+        "settings": "weight 600 · tracking -0.04em · leading 0.92 · sentence case; leave optical sizing on so large sizes tighten and gain contrast",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Bricolage Grotesque",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A grotesk with visible stroke contrast and slightly irregular curves, so headings look drawn rather than engineered. Suits reports, consultancies and design-led software that want warmth without a serif.",
+      "source_comparisons": [
+        "Beausite Classic",
+        "F37 Analog"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-ai-in-design-report-2026",
+        "aww-illoca",
+        "opl-ohhmydesign"
+      ]
+    },
+    {
+      "id": "cabinet-grotesk-black",
+      "name": "Cabinet Grotesk",
+      "type_class": "heavy-black",
+      "display_font": {
+        "family": "Cabinet Grotesk",
+        "slug": "cabinet-grotesk",
+        "weights": [
+          800
+        ],
+        "italic": false,
+        "settings": "weight 800 · tracking -0.035em · leading 0.9 · lowercase or sentence case, one or two words per line",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,800&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Cabinet Grotesk",
+        "slug": "cabinet-grotesk",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,800&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "A heavy sans with tight joins and an eccentric lowercase, friendly but loud. Suits bookshops, food, consumer subscriptions and marketing studios.",
+      "source_comparisons": [
+        "Champ",
+        "Uncut Sans"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,800&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-aardvark-book-club",
+        "opl-protip-marketing",
+        "opl-rendez-vous-franceclat"
+      ]
+    },
+    {
+      "id": "chillax-semibold",
+      "name": "Chillax",
+      "type_class": "rounded-friendly",
+      "display_font": {
+        "family": "Chillax",
+        "slug": "chillax",
+        "weights": [
+          600
+        ],
+        "italic": false,
+        "settings": "weight 600 · tracking -0.03em · leading 1.0 · sentence case",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=chillax@400,500,600&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Chillax",
+        "slug": "chillax",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=chillax@400,500,600&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A soft geometric sans with wide round letters and relaxed joins, warm at semibold and easy at text size. Suits consumer apps, community products, cafes and small friendly brands.",
+      "source_comparisons": [
+        "SF Pro Rounded",
+        "Open Runde"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=chillax@400,500,600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-uncle-rudy",
+        "opl-mat"
+      ]
+    },
+    {
+      "id": "chivo-black",
+      "name": "Chivo",
+      "type_class": "heavy-black",
+      "display_font": {
+        "family": "Chivo",
+        "weights": [
+          900
+        ],
+        "italic": false,
+        "settings": "weight 900 · tracking -0.05em · leading 0.88 · uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Chivo",
+        "weights": [
+          400,
+          700
+        ],
+        "italic": false,
+        "settings": "400 for paragraphs, 700 for navigation, tags and links · leading 1.35 · tracking -0.01em",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "A black grotesque in capitals with letters nearly colliding, and only two sizes on the page: enormous and small. Suits agencies, city and culture projects and musicians who want the type to land like a headline.",
+      "source_comparisons": [
+        "Elza",
+        "ABC Diatype Heavy",
+        "Suisse Intl Black"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-glitch-grit",
+        "opl-city-of-angels",
+        "aww-warm-fuzzy"
+      ]
+    },
+    {
+      "id": "clash-grotesk-regular",
+      "name": "Clash Grotesk",
+      "type_class": "grotesk-light",
+      "display_font": {
+        "family": "Clash Grotesk",
+        "slug": "clash-grotesk",
+        "weights": [
+          400
+        ],
+        "italic": false,
+        "settings": "weight 400 · tracking -0.03em · leading 0.95 · sentence case, or uppercase for one statement",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Clash Grotesk",
+        "slug": "clash-grotesk",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.4 · tracking 0",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A slightly narrow neo-grotesk with closed apertures, used at regular weight from marquee size down to paragraphs. Suits agencies and digital studios that want large type without heaviness.",
+      "source_comparisons": [
+        "Sneak",
+        "ABC Monument Grotesk"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-px-push",
+        "opl-wild-as",
+        "aww-sstr-friction-reduction"
+      ]
+    },
+    {
+      "id": "eb-garamond-quiet",
+      "name": "EB Garamond",
+      "type_class": "serif-text",
+      "display_font": {
+        "family": "EB Garamond",
+        "weights": [
+          400
+        ],
+        "italic": true,
+        "settings": "weight 400, italic for the title · tracking -0.01em · leading 1.1 · sentence case or all lowercase; the largest size stays near 40px",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "EB Garamond",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": true,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A humanist Garamond in roman and italic at two modest sizes, with no capitals and no bold. Suits set designers, antique dealers, wine, publishers and portfolios that whisper.",
+      "source_comparisons": [
+        "Edict",
+        "Louize"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-depo-luxe",
+        "opl-hebbia"
+      ]
+    },
+    {
+      "id": "epilogue-black",
+      "name": "Epilogue",
+      "type_class": "heavy-black",
+      "display_font": {
+        "family": "Epilogue",
+        "weights": [
+          900
+        ],
+        "italic": false,
+        "settings": "weight 900 · tracking -0.04em · leading 0.9 · sentence case or title case",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;900&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Epilogue",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;900&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "A broad black grotesque with a slightly uneven rhythm, at its best as a name set very large in mixed case. Suits entertainers, podcasts, consumer apps and blunt SaaS pages; emphasis comes from colour, not from a change of weight.",
+      "source_comparisons": [
+        "Die Grotesk D",
+        "Acme Gothic",
+        "FH Oscar"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;900&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-trevor-noah",
+        "opl-juggle"
+      ]
+    },
+    {
+      "id": "erode-sharp",
+      "name": "Erode",
+      "type_class": "serif-display",
+      "display_font": {
+        "family": "Erode",
+        "slug": "erode",
+        "weights": [
+          500
+        ],
+        "italic": false,
+        "settings": "weight 500 · tracking -0.025em · leading 0.95 · sentence case, or tight capitals at 32–40px for a single statement",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=erode@400,401,500,600&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Erode",
+        "slug": "erode",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": true,
+        "settings": "400 for body, 600 for emphasis, italic for titles of works · leading 1.5 · tracking 0",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=erode@400,401,500,600&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A serif with chiselled, angular curves and wedge serifs, sharp at display size and firm in text. Suits studios, galleries, advisory firms and written guides.",
+      "source_comparisons": [
+        "Noe Text",
+        "Reckless",
+        "Migra"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=erode@400,401,500,600&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-house-of-honey-1",
+        "aww-milledollars",
+        "aww-colonia-zacamil"
+      ]
+    },
+    {
+      "id": "franklin-source",
+      "name": "Libre Franklin / Source Serif 4",
+      "type_class": "grotesk-tight",
+      "display_font": {
+        "family": "Libre Franklin",
+        "weights": [
+          700
+        ],
+        "italic": false,
+        "settings": "weight 700 · tracking -0.035em · leading 0.92 · uppercase for the title, sentence case for section headings",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Source Serif 4",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": true,
+        "settings": "400 for body, 600 for emphasis, italic for quotations · leading 1.55 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "An American gothic for headings over a sober transitional serif for reading, the pairing of a newspaper front page. Suits essays, annual reports, archives and finance pages that have real paragraphs.",
+      "source_comparisons": [
+        "Founders Grotesk",
+        "Die Grotesk",
+        "NON Natural Grotesk"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-dragonfly-redux",
+        "aww-trevor-noah",
+        "aww-mosbys-files"
+      ]
+    },
+    {
+      "id": "gambarino-general",
+      "name": "Gambarino / General Sans",
+      "type_class": "serif-display",
+      "display_font": {
+        "family": "Gambarino",
+        "slug": "gambarino",
+        "weights": [
+          400
+        ],
+        "italic": false,
+        "settings": "weight 400 (single cut) · tracking -0.02em · leading 0.92 · sentence case",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=gambarino@400&display=swap",
+          "https://api.fontshare.com/v2/css?f[]=general-sans@400,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "General Sans",
+        "slug": "general-sans",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, navigation and buttons, 500 for emphasis · leading 1.5",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=gambarino@400&display=swap",
+          "https://api.fontshare.com/v2/css?f[]=general-sans@400,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A narrow, sharp display serif for headlines against a small plain sans: a five-to-one jump with nothing between. Suits agencies, bakeries and restaurants, fashion and editorial brands.",
+      "source_comparisons": [
+        "PP Editorial New",
+        "Migra"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=gambarino@400&display=swap",
+        "https://api.fontshare.com/v2/css?f[]=general-sans@400,500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-hilden-kaira",
+        "opl-tab-kitchen-bakery",
+        "opl-glide-typeface",
+        "aww-milledollars"
+      ]
+    },
+    {
+      "id": "general-sans-bold",
+      "name": "General Sans",
+      "type_class": "grotesk-tight",
+      "display_font": {
+        "family": "General Sans",
+        "slug": "general-sans",
+        "weights": [
+          700
+        ],
+        "italic": false,
+        "settings": "weight 700 · tracking -0.02em · leading 0.9 · sentence case; sizes jump straight from 16px text to 10vw and larger",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=general-sans@400,500,700&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "General Sans",
+        "slug": "general-sans",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body and lists, 500 for emphasis · leading 1.45 · tracking 0",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=general-sans@400,500,700&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A grotesk with slightly geometric bowls, set bold and very large against plain 16px text with nothing in between. Suits studios, type and product launches, and finance or tech brands that lead with the name.",
+      "source_comparisons": [
+        "PP Neue Montreal",
+        "Aeonik"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=general-sans@400,500,700&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-pp-neue-montreal",
+        "aww-moto-finance",
+        "opl-brikkenco",
+        "aww-nothin"
+      ]
+    },
+    {
+      "id": "hanken-medium",
+      "name": "Hanken Grotesk",
+      "type_class": "grotesk-tight",
+      "display_font": {
+        "family": "Hanken Grotesk",
+        "weights": [
+          500
+        ],
+        "italic": false,
+        "settings": "weight 500 · tracking -0.05em · leading 0.9 · sentence case; one statement size (about 6vw) used for every heading",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Hanken Grotesk",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.45 · tracking -0.005em",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "Medium-weight grotesk statements at one large size against caption-size text: a two-size system with no bold. Suits portfolios, agencies and tools that speak in short declarative lines.",
+      "source_comparisons": [
+        "Akzidenz Grotesk",
+        "LayGrotesk"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-bleibtgleich26",
+        "aww-made-with-gsap-1",
+        "opl-locker-land",
+        "opl-builders-table"
+      ]
+    },
+    {
+      "id": "imbue-albert",
+      "name": "Imbue / Albert Sans",
+      "type_class": "serif-display",
+      "display_font": {
+        "family": "Imbue",
+        "weights": [
+          400
+        ],
+        "italic": false,
+        "settings": "weight 400 with optical sizing on · tracking -0.01em · leading 0.9 · uppercase, sized so one short word fills its column (6–12vw)",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Imbue:wght@400&family=Albert+Sans:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Albert Sans",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.55 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Imbue:wght@400&family=Albert+Sans:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A tall, condensed high-contrast serif whose capitals read like a masthead or a shop fascia. Suits residences, hotels, restaurants and wine, where a short name can stand floor to ceiling.",
+      "source_comparisons": [
+        "Ambroise Francois"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Imbue:wght@400&family=Albert+Sans:wght@400;500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-era-residence",
+        "opl-le-petit-bleu"
+      ]
+    },
+    {
+      "id": "jost-caps",
+      "name": "Jost",
+      "type_class": "geometric",
+      "display_font": {
+        "family": "Jost",
+        "weights": [
+          700
+        ],
+        "italic": false,
+        "settings": "weight 700 · tracking -0.03em · leading 0.9 · uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Jost",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "The pointed, circular geometry of the 1920s in bold capitals, with the same family at reading size. Suits space, science, museums, architecture and anything that should feel like a mid-century poster.",
+      "source_comparisons": [
+        "Futura Std Bold",
+        "Futura PT"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-21-hrs-on-the-moon",
+        "aww-leo-parpeix-portfolio-2026"
+      ]
+    },
+    {
+      "id": "literata-book",
+      "name": "Literata",
+      "type_class": "serif-text",
+      "display_font": {
+        "family": "Literata",
+        "weights": [
+          500
+        ],
+        "italic": false,
+        "settings": "weight 500 with optical sizing on · tracking -0.02em · leading 1.05 · sentence case",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Literata",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": true,
+        "settings": "400 for body, 600 for emphasis, italic for titles · leading 1.6 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A sturdy screen-reading serif with a large x-height; headings are simply the text face at medium weight and a larger size. Suits essays, reports, newsletters and knowledge products.",
+      "source_comparisons": [
+        "Albra Book",
+        "Signifier",
+        "Domaine Text"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-the-new-industrials",
+        "aww-mosbys-files",
+        "opl-monte"
+      ]
+    },
+    {
+      "id": "newsreader-light",
+      "name": "Newsreader",
+      "type_class": "serif-light-large",
+      "display_font": {
+        "family": "Newsreader",
+        "weights": [
+          300
+        ],
+        "italic": false,
+        "settings": "weight 300 with optical sizing on · tracking -0.05em · leading 0.9 · sentence case at 12–14vw; chapter headings drop to the text weight at about 30px",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Newsreader",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": true,
+        "settings": "400 for body, 500 for emphasis, italic for titles · leading 1.6 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "One news serif with optical sizes: light and very tight when huge, open and bookish at 18px. Suits long-form stories, culture pieces, journals and research write-ups.",
+      "source_comparisons": [
+        "Self Modern",
+        "PP Editorial New Light"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-the-queue",
+        "opl-leedlime",
+        "opl-le-petit-bleu"
+      ]
+    },
+    {
+      "id": "panchang-switzer",
+      "name": "Panchang / Switzer",
+      "type_class": "extended-heavy",
+      "display_font": {
+        "family": "Panchang",
+        "slug": "panchang",
+        "weights": [
+          700
+        ],
+        "italic": false,
+        "settings": "weight 700 · tracking -0.02em · leading 1.0 · uppercase; four words or fewer per line because the face is very wide",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=panchang@700&display=swap",
+          "https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Switzer",
+        "slug": "switzer",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=panchang@700&display=swap",
+          "https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A flat-sided extended grotesk in heavy capitals, wide enough that two words fill the screen, with a neutral sans kept small. Suits portfolios, real estate, travel and brand sites that want a broad, confident wordmark.",
+      "source_comparisons": [
+        "Monument Extended",
+        "Owners Wide",
+        "Nimbus Sans Extended"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=panchang@700&display=swap",
+        "https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-belen-jones",
+        "aww-lxl-creative",
+        "aww-realevate",
+        "aww-the-tuscan-journey-begins"
+      ]
+    },
+    {
+      "id": "pilcrow-rounded",
+      "name": "Pilcrow Rounded",
+      "type_class": "rounded-friendly",
+      "display_font": {
+        "family": "Pilcrow Rounded",
+        "slug": "pilcrow-rounded",
+        "weights": [
+          700
+        ],
+        "italic": false,
+        "settings": "weight 700 · tracking -0.05em · leading 0.9 · all lowercase, one or two words per line",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=pilcrow-rounded@400,500,700&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Pilcrow Rounded",
+        "slug": "pilcrow-rounded",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0; lowercase throughout is fine",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=pilcrow-rounded@400,500,700&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A sturdy sans with fully rounded stroke ends, set bold and tight in lowercase with one small size for everything else. Suits toys, gadgets, cosmetics and other objects with soft moulded edges.",
+      "source_comparisons": [
+        "Milling Triplex",
+        "Ease"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=pilcrow-rounded@400,500,700&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-when-you-wish-upon-a-starboy",
+        "opl-anidachi",
+        "aww-artem-shcherbakov"
+      ]
+    },
+    {
+      "id": "red-hat-black",
+      "name": "Red Hat Display / Red Hat Text",
+      "type_class": "heavy-black",
+      "display_font": {
+        "family": "Red Hat Display",
+        "weights": [
+          900
+        ],
+        "italic": false,
+        "settings": "weight 900 · tracking -0.03em · leading 0.92 · uppercase; centred three-line stacks work well",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@900&family=Red+Hat+Text:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Red Hat Text",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@900&family=Red+Hat+Text:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2.5rem, 1.2rem + 5vw, 5.5rem)"
+      },
+      "grammar": "A geometric black with round bowls and flat terminals, cleaner and more even than a grotesque at the same weight. Suits fintech, apps and portfolios that want heavy type with a tidy, technical finish.",
+      "source_comparisons": [
+        "FH Oscar",
+        "Futura Bold"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@900&family=Red+Hat+Text:wght@400;500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-risk",
+        "aww-leo-parpeix-portfolio-2026"
+      ]
+    },
+    {
+      "id": "rokkitt-literata",
+      "name": "Rokkitt / Literata",
+      "type_class": "slab",
+      "display_font": {
+        "family": "Rokkitt",
+        "weights": [
+          800
+        ],
+        "italic": false,
+        "settings": "weight 800 · tracking -0.01em · leading 0.85 · uppercase, sized by cap height (about 14vw)",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Rokkitt:wght@800&family=Literata:ital,wght@0,400;0,600;1,400;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Literata",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": true,
+        "settings": "400 for body, 600 for emphasis · leading 1.6 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Rokkitt:wght@800&family=Literata:ital,wght@0,400;0,600;1,400;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "Narrow geometric slab capitals as a tall title block, then a bookish serif for a long essay beneath. Suits manufacturing, trades, manifestos and industrial history.",
+      "source_comparisons": [
+        "Albra Book"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Rokkitt:wght@800&family=Literata:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-the-new-industrials"
+      ]
+    },
+    {
+      "id": "roundo-soft",
+      "name": "Roundo",
+      "type_class": "rounded-friendly",
+      "display_font": {
+        "family": "Roundo",
+        "slug": "roundo",
+        "weights": [
+          500
+        ],
+        "italic": false,
+        "settings": "weight 500 · tracking -0.025em · leading 1.05 · sentence case; colour the type to its section instead of black",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=roundo@400,500,600&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Roundo",
+        "slug": "roundo",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": false,
+        "settings": "400 for body, 600 for emphasis · leading 1.5 · tracking 0",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=roundo@400,500,600&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A rounded geometric sans at medium weight and a generous text size, gentle without looking childish. Suits wellness, home goods, family apps and everyday money tools.",
+      "source_comparisons": [
+        "Ease",
+        "Open Runde"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=roundo@400,500,600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-anidachi",
+        "opl-billow"
+      ]
+    },
+    {
+      "id": "schibsted-heavy",
+      "name": "Schibsted Grotesk",
+      "type_class": "grotesk-tight",
+      "display_font": {
+        "family": "Schibsted Grotesk",
+        "weights": [
+          800
+        ],
+        "italic": false,
+        "settings": "weight 800 · tracking -0.05em · leading 0.88 · sentence case or all lowercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Schibsted Grotesk",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": false,
+        "settings": "400 for paragraphs, 600 for navigation and other functional text · leading 1.4 · tracking -0.01em",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A compact, warm grotesk set heavy with letters almost touching; small text stays in the same family at semibold. Suits music, events and culture pages where the type is the image.",
+      "source_comparisons": [
+        "ABC Diatype",
+        "Khteka"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-paul-kalkbrenner",
+        "opl-rendez-vous-franceclat",
+        "aww-monolog"
+      ]
+    },
+    {
+      "id": "sentient-light",
+      "name": "Sentient",
+      "type_class": "serif-light-large",
+      "display_font": {
+        "family": "Sentient",
+        "slug": "sentient",
+        "weights": [
+          300
+        ],
+        "italic": false,
+        "settings": "weight 300 · tracking -0.015em · leading 1.0 · sentence case; about 8vw for the headline, 40px for statements",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=sentient@300,400,401,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Sentient",
+        "slug": "sentient",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": true,
+        "settings": "400 for body, 500 for emphasis · leading 1.55 · tracking 0",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=sentient@300,400,401,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A soft, low-contrast serif in a light weight, more book than fashion magazine, large and calm in sentence case. Suits outdoor and craft products, restaurants, cameras and slow consumer goods.",
+      "source_comparisons": [
+        "Season Mix",
+        "Exposure",
+        "Self Modern"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=sentient@300,400,401,500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-seasats",
+        "opl-poetry-camera",
+        "opl-le-petit-bleu"
+      ]
+    },
+    {
+      "id": "spartan-figtree",
+      "name": "League Spartan / Figtree",
+      "type_class": "geometric",
+      "display_font": {
+        "family": "League Spartan",
+        "weights": [
+          700
+        ],
+        "italic": false,
+        "settings": "weight 700 · tracking -0.04em · leading 0.88 · lowercase or sentence case",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Figtree:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Figtree",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": false,
+        "settings": "400 for body, 600 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Figtree:wght@400;600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A compact bold geometric with a low waist, punchy in short lowercase lines, over a friendly open text sans. Suits newsletters, consumer products, creators and small shops.",
+      "source_comparisons": [
+        "Degular",
+        "Roobert"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Figtree:wght@400;600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-lennys-newsletter-product-pass",
+        "opl-near",
+        "opl-sand-studio",
+        "aww-aardvark-book-club"
+      ]
+    },
+    {
+      "id": "stack-sans-light",
+      "name": "Stack Sans Headline / Stack Sans Text",
+      "type_class": "geometric",
+      "display_font": {
+        "family": "Stack Sans Headline",
+        "weights": [
+          300
+        ],
+        "italic": false,
+        "settings": "weight 300 · tracking -0.022em · leading 1.05 · sentence case; a heading may be two-tone, grey then full ink",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@300&family=Stack+Sans+Text:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Stack Sans Text",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@300&family=Stack+Sans+Text:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A geometric sans in a light weight at large size, soft and exact at once, with its text cut underneath. Suits consumer apps, utilities and developer tools that want to feel calm and modern.",
+      "source_comparisons": [
+        "Mluvka",
+        "Roobert"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@300&family=Stack+Sans+Text:wght@400;500&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-screentune",
+        "opl-dialkit",
+        "opl-typewave"
+      ]
+    },
+    {
+      "id": "stix-plain-roman",
+      "name": "STIX Two Text",
+      "type_class": "serif-text",
+      "display_font": {
+        "family": "STIX Two Text",
+        "weights": [
+          400
+        ],
+        "italic": true,
+        "settings": "weight 400 · tracking -0.026em · leading 1.1 · sentence case at 2.6–3.6vw; one running line may be set in italic capitals",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "STIX Two Text",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": false,
+        "settings": "400 for body, 600 for emphasis · leading 1.45 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "The plain Times-style roman of a typed document, slightly tightened and never larger than a few vw. Suits vehicles and tools presented dryly, artists' pages, investment memos and anything meant to look undesigned on purpose.",
+      "source_comparisons": [
+        "Untitled Serif",
+        "Times New Roman",
+        "FK Roman Standard"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-transport",
+        "opl-shawn-golden",
+        "aww-dragonfly-redux"
+      ]
+    },
+    {
+      "id": "switzer-roman",
+      "name": "Switzer",
+      "type_class": "grotesk-light",
+      "display_font": {
+        "family": "Switzer",
+        "slug": "switzer",
+        "weights": [
+          400
+        ],
+        "italic": false,
+        "settings": "weight 400 · tracking -0.03em · leading 1.1 · sentence case; headings stay small (28–40px) and at most one line jumps to 5vw",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Switzer",
+        "slug": "switzer",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for everything, 500 only for names and links · leading 1.45 · tracking -0.01em; hierarchy by ink against mid-grey",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A single roman weight of a Swiss neo-grotesk at two or three modest sizes; position and grey value do the work that size and bold usually do. Suits architects, galleries, studios and any quiet page where photographs carry the scale.",
+      "source_comparisons": [
+        "Neue Haas Grotesk 55 Roman",
+        "Helvetica Now"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=switzer@400,500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-revelatio-studio",
+        "opl-spatial",
+        "aww-pensatori-irrazionali",
+        "opl-compile"
+      ]
+    },
+    {
+      "id": "switzer-semibold",
+      "name": "Switzer",
+      "type_class": "grotesk-tight",
+      "display_font": {
+        "family": "Switzer",
+        "slug": "switzer",
+        "weights": [
+          600
+        ],
+        "italic": false,
+        "settings": "weight 600 · tracking -0.04em · leading 0.95 · sentence case; charcoal rather than pure black",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "text_font": {
+        "family": "Switzer",
+        "slug": "switzer",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking -0.005em",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap",
+          "https://cdn.fontshare.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "One neo-grotesk doing everything: semibold headings pulled tight, small regular text, no capitals and no second voice. Suits software, hardware and studio pages that want to look exact and unshowy.",
+      "source_comparisons": [
+        "Suisse Intl",
+        "Neue Haas Grotesk"
+      ],
+      "discovery_urls": [
+        "https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-noho",
+        "opl-vessa",
+        "aww-aspen-search",
+        "opl-rows"
+      ]
+    },
+    {
+      "id": "tiktok-sans-wide",
+      "name": "TikTok Sans",
+      "type_class": "extended-heavy",
+      "display_font": {
+        "family": "TikTok Sans",
+        "weights": [
+          800
+        ],
+        "italic": false,
+        "settings": "weight 800 at font-stretch 150% (load the wdth axis and use its widest setting) · tracking -0.01em · leading 1.0 · uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=TikTok+Sans:wdth,wght@75..150,300..900&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "TikTok Sans",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "normal width · 400 for body, 500 for emphasis · leading 1.45 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=TikTok+Sans:wdth,wght@75..150,300..900&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "One variable grotesk stretched wide and bold for the headline and the closing statement, then returned to normal width for reading. Suits personal portfolios, apps and tech brands that want width without a second family.",
+      "source_comparisons": [
+        "Herokid Wide",
+        "At Aero",
+        "Wintyr"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=TikTok+Sans:wdth,wght@75..150,300..900&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-haoqi-design",
+        "opl-tara",
+        "aww-produx-design",
+        "opl-proooof"
+      ]
+    },
+    {
+      "id": "unbounded-onest",
+      "name": "Unbounded / Onest",
+      "type_class": "extended-heavy",
+      "display_font": {
+        "family": "Unbounded",
+        "weights": [
+          800
+        ],
+        "italic": false,
+        "settings": "weight 800 · tracking -0.03em · leading 1.0 · uppercase",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Onest:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Onest",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Onest:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A wide display sans built from rounded squares, heavy and a little architectural, beside a clean text grotesk. Suits architecture indexes, watches, mobility and events that want a title with a constructed feel.",
+      "source_comparisons": [
+        "IntraNet",
+        "Nekst",
+        "Owners Wide"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Onest:wght@400;500&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-belgrade-architecture",
+        "aww-the-watch",
+        "aww-risk",
+        "aww-house-of-honey-1"
+      ]
+    },
+    {
+      "id": "work-sans-light",
+      "name": "Work Sans",
+      "type_class": "grotesk-light",
+      "display_font": {
+        "family": "Work Sans",
+        "weights": [
+          300
+        ],
+        "italic": false,
+        "settings": "weight 300 · tracking -0.035em · leading 1.0 · sentence case",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Work Sans",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.55 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A light grotesque with open, slightly old-fashioned shapes; large headings look airy and the text weight beneath stays easy to read. Suits AI and research products, fashion houses and calm brand sites.",
+      "source_comparisons": [
+        "ABC Favorit",
+        "Clarkson Light",
+        "PP Mori"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-cerebrium",
+        "aww-squarespace-foundations",
+        "aww-boc-studio"
+      ]
+    },
+    {
+      "id": "young-source",
+      "name": "Young Serif / Source Serif 4",
+      "type_class": "serif-text",
+      "display_font": {
+        "family": "Young Serif",
+        "weights": [
+          400
+        ],
+        "italic": false,
+        "settings": "weight 400 (single heavy cut) · tracking -0.02em · leading 0.95 · sentence case",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Young+Serif:wght@400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Source Serif 4",
+        "weights": [
+          400,
+          600
+        ],
+        "italic": true,
+        "settings": "400 for body, 600 for emphasis, italic for quotations · leading 1.55 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Young+Serif:wght@400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A heavy, round old-style headline face with soft bracketed serifs over a clear transitional text serif. Suits essays, food, independent publishers and personal sites that want warmth with weight.",
+      "source_comparisons": [
+        "FS Kim",
+        "Recoleta",
+        "Gelica"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Young+Serif:wght@400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-applied-imagination",
+        "opl-flowjam-2",
+        "opl-marina-rachello"
+      ]
+    },
+    {
+      "id": "zilla-slab-even",
+      "name": "Zilla Slab",
+      "type_class": "slab",
+      "display_font": {
+        "family": "Zilla Slab",
+        "weights": [
+          600
+        ],
+        "italic": false,
+        "settings": "weight 600 · tracking -0.025em · leading 1.0 · sentence case",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Zilla Slab",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": true,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "A contemporary slab with smooth curves and unbracketed serifs, even enough to carry headings and paragraphs alike. Suits developer tools, personal sites, open-source and nonprofit projects.",
+      "source_comparisons": [
+        "Museo Slab"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap"
+      ],
+      "source_site_ids": [
+        "opl-justin-lerner"
+      ]
+    },
+    {
+      "id": "zodiak-hairline",
+      "name": "Zodiak / Hanken Grotesk",
+      "type_class": "serif-light-large",
+      "display_font": {
+        "family": "Zodiak",
+        "slug": "zodiak",
+        "weights": [
+          100,
+          300
+        ],
+        "italic": false,
+        "settings": "weight 100 above 96px, 300 for 28–36px statements · tracking -0.01em · leading 1.0 · capitals for the headline, sentence case for statements; never bold",
+        "provider": "fontshare",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=zodiak@100,300&display=swap",
+          "https://cdn.fontshare.com",
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "text_font": {
+        "family": "Hanken Grotesk",
+        "weights": [
+          400,
+          500
+        ],
+        "italic": false,
+        "settings": "400 for body, 500 for emphasis · leading 1.5 · tracking 0",
+        "provider": "google",
+        "discovery_urls": [
+          "https://api.fontshare.com",
+          "https://api.fontshare.com/v2/css?f[]=zodiak@100,300&display=swap",
+          "https://cdn.fontshare.com",
+          "https://fonts.googleapis.com",
+          "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap",
+          "https://fonts.gstatic.com"
+        ]
+      },
+      "scale": {
+        "step-small": "clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem)",
+        "step-body": "clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem)",
+        "step-lead": "clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem)",
+        "step-head": "clamp(2rem, 1.3rem + 3.2vw, 4rem)"
+      },
+      "grammar": "Hairline serif capitals set large enough that the thin strokes read as drawing, with a small neutral sans for everything practical. Suits lodges, spas, architecture and interiors; keep it on flat pale or dark fields where the strokes have full contrast.",
+      "source_comparisons": [
+        "PP Fragment",
+        "PP Editorial New Ultralight",
+        "Cardinal Classic Long"
+      ],
+      "discovery_urls": [
+        "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap",
+        "https://api.fontshare.com/v2/css?f[]=zodiak@100,300&display=swap"
+      ],
+      "source_site_ids": [
+        "aww-tengile-malamala-collection",
+        "opl-deeo-studio-2",
+        "aww-normal-is-boring",
+        "aww-white-desert"
+      ]
+    }
+  ]
+}

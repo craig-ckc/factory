@@ -12,9 +12,10 @@ Make deliberate decisions about what people understand, what they can do, and ho
 1. Establish who arrives, what they need to understand or do, their content and constraints, and their actual use context: first visit or repeated work, time pressure, device, input, and environment. Separate supplied evidence from assumptions.
 2. Inspect the existing rendered product, source components, tokens, content, and relevant interactions. Establish visual authority and whether this task preserves, extends, replaces, or creates a direction using [Direction and context](../../references/design/direction.md). An authorized redesign must not quietly become incumbent-system polish; an extension must not invent a disconnected visual language.
 3. Map the primary and meaningful alternate paths, navigation, hierarchy, disclosure, feedback, and recovery. Define the information that leads and the action it supports. Build the structure from this product's questions, claims, objects, and evidence rather than a familiar page template.
-4. Resolve composition, density, typography, palette, media, and interaction choices together. For foundational or substantial visual work, use [Craft execution](../../references/design/execution.md) to choose an implementable structure, role values, geometry, and state/adaptation decisions. Use appropriate references and explain transferable principles; when composition or interaction remains materially open, compare structurally different approaches through [Prototype](../prototype/SKILL.md). A small settled change needs no concept workshop.
-5. Read the relevant craft references below before settling the affected decisions. Specify responsive and state behavior while shaping the experience, not after the ideal screenshot is finished. Collaborate with Architecture/Implementation where data, platform, or performance constraints affect the design.
-6. Critique a realistic rendered sketch or first implemented slice. Write down the largest actual weaknesses, their visible or behavioral consequences, and the next corrections. Check that hierarchy, content, identity, behavior, and task fit survive beyond the first viewport. Fix structural weaknesses before adding detail. Reasoned visual judgment names a visible consequence and a suitable improvement; it is more than a stylistic preference.
+4. For genuinely open new or replacement foundations, follow [Art direction](../../references/design/art-direction.md): inventory the subject and obvious category prior, inspect strong actual references, consult positive catalogue knowledge, and materialize three viable high-fidelity candidates across structural and visual families. Compare the same lead/task content, one hard continuation, and a credible phone composition. Palette variants of one concept do not count. Choose from the brief and rendered evidence without adding mandatory human approval; if the user is choosing, show real visuals. A settled local change inherits its language.
+5. Record the selected study and compact grammar—topology, type character/scale, palette coverage, material/media, density/rhythm, and controls/states—as implementation authority. Use [Craft execution](../../references/design/execution.md) to turn that grammar into geometry, role values, and state/adaptation decisions. Use [Prototype](../prototype/SKILL.md) for the focused studies or remaining consequential uncertainties.
+6. Read the relevant craft references below before settling the affected decisions. Specify responsive and state behavior while shaping the experience, not after the ideal screenshot is finished. Collaborate with Architecture/Implementation where data, platform, or performance constraints affect the design.
+7. Critique the actual render against the selected study, including the hard continuation and phone. Write down the largest actual weaknesses, their visible or behavioral consequences, and the next corrections. A weak premise or a return to the rejected identity requires REBUILD at the responsible foundation; local polish and functional correctness cannot establish design acceptance. User rejection reopens the direction even after PASS. Reasoned judgment names a visible consequence and a suitable improvement.
 
 ## Craft references
 
@@ -23,6 +24,7 @@ Read by the decision being made, not as a whole-library checklist. Use establish
 | Decision | Reference |
 | --- | --- |
 | Authority, purpose, product identity, references, design handoff | [Direction and context](../../references/design/direction.md) |
+| Open foundations, positive design vocabulary, distinct rendered candidates, selected visual grammar | [Art direction](../../references/design/art-direction.md) |
 | Turning a direction into geometry, role tokens, composition and a working slice | [Craft execution](../../references/design/execution.md) |
 | Structure, hierarchy, grouping, rhythm, density | [Layout](../../references/design/layout.md) |
 | Type roles, font character, scale, wrapping, delivery | [Typography](../../references/design/typography.md) |
@@ -40,7 +42,7 @@ The [Interface playbook](../../playbooks/interface.md) connects direction, build
 
 ## Output
 
-A concise design handoff: user/context and primary task; authoritative source and preserve/change boundary; content-led hierarchy and composition; visual and interaction decisions with rationale; relevant states and adaptation; evidence and open choices. Record it in the existing issue/specification or task notes. For a local refinement, capture only decisions that change rather than producing a new design document.
+A concise design handoff: user/context and primary task; authoritative source and preserve/change boundary; selected rendered study and compact visual grammar; rationale, relevant states/adaptation, evidence, and open choices. For open foundations, retain the three studies and selection tradeoffs. Record it in the existing issue/specification or task notes. For a local refinement, capture only decisions that change rather than producing a new design document.
 
 ## Finish
 

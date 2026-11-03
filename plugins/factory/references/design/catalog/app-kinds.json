@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "kind": "app-kinds",
+  "role": "Source-reported product-kind and style compatibility",
+  "eligible_modes": [
+    "operate"
+  ],
+  "usage": {
+    "authority": "Candidate/reference material. User intent, binding constraints and authoritative project design outrank this catalogue. Selected grammar is a deliberate option to realize and test, not a global rule.",
+    "values": "Geometry, style conditions and numeric recipes belong to the candidate and its source context. Source-reported scores, local pitfalls and historical notes are not global acceptance criteria.",
+    "pointers": "Site/font URLs are unverified discovery pointers. Inspect actual references and verify availability and reuse rights before use. No linked asset rights are conveyed.",
+    "runtime": "Motion IDs and upstream implementation names describe source examples; Factory does not provide those upstream APIs or execute these records."
+  },
+  "source": {
+    "project": "Taste Skill",
+    "repository": "https://github.com/Leonxlnx/taste-skill",
+    "commit": "12af471f627f866411b4bd785b19646d3672784c",
+    "file": "skills/taste-skill/library/app.json",
+    "sha256": "3678ccbe1e8d05feff6d4f07fa16a0d610aefeea5e697e842a876713ba763cf5",
+    "license": "MIT"
+  },
+  "records": [
+    {
+      "id": "analytics",
+      "name": "Analytics",
+      "grammar": "B2B analytics, marketing and growth reporting",
+      "style_ids": [
+        "framed-sheet",
+        "achromatic-ledger",
+        "accent-ladder"
+      ],
+      "screens": [
+        "analytics",
+        "list",
+        "detail"
+      ]
+    },
+    {
+      "id": "builder",
+      "name": "Builder",
+      "grammar": "flow, form, page and automation builders",
+      "style_ids": [
+        "framed-sheet",
+        "achromatic-ledger"
+      ],
+      "screens": [
+        "builder",
+        "list",
+        "settings"
+      ]
+    },
+    {
+      "id": "commerce",
+      "name": "Commerce",
+      "grammar": "seller and shop back offices: orders, payouts, products",
+      "style_ids": [
+        "achromatic-ledger",
+        "framed-sheet"
+      ],
+      "screens": [
+        "overview",
+        "list",
+        "detail"
+      ]
+    },
+    {
+      "id": "community",
+      "name": "Community",
+      "grammar": "community, events and media back offices",
+      "style_ids": [
+        "true-black-flat",
+        "accent-ladder"
+      ],
+      "screens": [
+        "overview",
+        "list",
+        "detail"
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator",
+      "grammar": "newsletters, creator studios, audience insights",
+      "style_ids": [
+        "accent-ladder",
+        "editorial-greeting",
+        "true-black-flat"
+      ],
+      "screens": [
+        "overview",
+        "analytics",
+        "list"
+      ]
+    },
+    {
+      "id": "devtools",
+      "name": "Devtools",
+      "grammar": "developer platforms: deploys, sessions, API keys, usage",
+      "style_ids": [
+        "framed-sheet",
+        "data-terminal",
+        "achromatic-ledger"
+      ],
+      "screens": [
+        "overview",
+        "list",
+        "settings"
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "grammar": "money homes, budgeting, accounting, seller balances",
+      "style_ids": [
+        "achromatic-ledger",
+        "pastel-consumer"
+      ],
+      "screens": [
+        "overview",
+        "list",
+        "settings"
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets",
+      "grammar": "trading, research and monitoring read in long sessions",
+      "style_ids": [
+        "data-terminal",
+        "true-black-flat"
+      ],
+      "screens": [
+        "analytics",
+        "list",
+        "detail"
+      ]
+    },
+    {
+      "id": "report",
+      "name": "Report",
+      "grammar": "generated or exported reports with no app around them",
+      "style_ids": [
+        "achromatic-ledger",
+        "framed-sheet"
+      ],
+      "screens": [
+        "report"
+      ]
+    },
+    {
+      "id": "smb-admin",
+      "name": "Smb Admin",
+      "grammar": "small-business and SaaS admin with plans, onboarding and growth nudges",
+      "style_ids": [
+        "accent-ladder",
+        "framed-sheet"
+      ],
+      "screens": [
+        "overview",
+        "list",
+        "settings"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Support",
+      "grammar": "support inboxes, queues, helpdesks",
+      "style_ids": [
+        "achromatic-ledger",
+        "framed-sheet"
+      ],
+      "screens": [
+        "inbox",
+        "list",
+        "settings"
+      ]
+    },
+    {
+      "id": "wallet",
+      "name": "Wallet",
+      "grammar": "consumer wallets, crypto, personal finance on the go",
+      "style_ids": [
+        "pastel-consumer",
+        "achromatic-ledger"
+      ],
+      "screens": [
+        "wallet",
+        "list",
+        "settings"
+      ]
+    },
+    {
+      "id": "workspace",
+      "name": "Workspace",
+      "grammar": "team hubs and personal homes",
+      "style_ids": [
+        "editorial-greeting",
+        "achromatic-ledger"
+      ],
+      "screens": [
+        "home",
+        "inbox",
+        "settings"
+      ]
+    }
+  ]
+}
