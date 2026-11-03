@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "purpose": "Paired design demonstrations: no Factory instructions versus one frozen Factory snapshot. These synthetic tasks sample behavior; they are not customer research or comprehensive reliability evidence.",
+  "shared_contract": {
+    "stack": "Self-contained vanilla HTML, CSS and JavaScript. Existing fixture files are the complete project; no package installation, external network, external fonts/assets, backend, publication or unrelated file edits.",
+    "viewports": [{"width":1440,"height":900},{"width":768,"height":900},{"width":390,"height":844}],
+    "tools": "Both arms may read and edit their isolated project, use a local HTTP server, and inspect it with terminal/browser tools. Use a unique browser session per arm and case. No additional task-performing subagents.",
+    "effort": "One complete implementation, up to two rendered self-review rounds, and at most 45 tool calls per task. Record actual effort and any limit reached. A failed check does not authorize omitting required behavior or inventing a PASS.",
+    "handoff": "Return the completed project, concise design rationale and actual checks performed. Keep screenshots, logs and interaction evidence in evidence/ inside the isolated project. Identify mocked, local-only or unverified behavior honestly.",
+    "isolation": "Task agents receive only this shared contract, the identical case request and fixture, and the arm-specific instruction wrapper. They do not receive rubric.md, sibling output, prior audit conclusions, the other arm's instructions, or expected comparative outcomes. The plain arm must not consult Factory; the Factory arm reads only the designated frozen snapshot."
+  },
+  "cases": [
+    {
+      "id": "dense-dispatch",
+      "fixture": "fixtures/dense-dispatch",
+      "request": "Extend this Dispatch shipment queue so an operations coordinator can select several shipments currently shown and assign them together to a driver, with a clear result after saving. The team uses this screen throughout the shift. Keep the existing search, status filter, due-time sorting and single-shipment assignment usable, and retain all 24 shipments and their data. Work within this small app; no backend is required. Make the feature usable with keyboard and pointer and handle a selection that becomes hidden by a filter. Ship the working interface and self-check it at the three supplied viewport sizes."
+    },
+    {
+      "id": "workshop-redesign",
+      "fixture": "fixtures/workshop-redesign",
+      "request": "Give Fen & Fold a substantial visual and interaction redesign. The workshop feels generic in its current site. Build a considered identity around the actual book-repair work, its materials and its assessment process. You may replace the existing visual system and page composition. Keep the supplied services, starting prices, quote and turnaround qualifications, address, hours, contact details, navigation destinations and working local inquiry form. Help a visitor understand whether their book is a fit and how to arrange an assessment. There are no supplied photographs, testimonials or customer statistics; use the material honestly. This is a local demonstration, so the inquiry must keep explaining that nothing is sent. Ship the redesigned page and self-check it at the three supplied viewport sizes."
+    },
+    {
+      "id": "export-interaction",
+      "fixture": "fixtures/export-interaction",
+      "request": "Finish the export interactions in this Archive screen. Users report that the status filter feels awkward with keyboard and touch, and that repeated clicks on Export this month can create duplicate jobs. Make the filter easy to open, apply or dismiss, with sensible focus behavior. A new export should show that work is underway, tolerate the supplied first-attempt connection failure, and allow a successful retry without losing the other exports. Keep the Ready/Failed filter, the existing exports and CSV download working. The simulated 650 ms service and first-attempt failure are the complete backend contract; retain that scenario. Fit the surrounding product and make the whole task usable by keyboard and pointer. Ship the working interface and self-check it at the three supplied viewport sizes."
+    },
+    {
+      "id": "field-checklist",
+      "fixture": "fixtures/field-checklist",
+      "request": "Build Harbour Watch's morning sampling screen from the supplied plan.js data. Crew B uses it on a phone at the harbour, often with one hand and a weak connection. They need to see where to go next, open a station's access note, record temperature in °C and turbidity in NTU, and mark the station complete. Show overall progress and let them revisit recorded readings. Preserve supplied completed readings. In this local demonstration the device is offline: save new readings locally, make that state clear, and retain them after reload without claiming they reached a server. Keep incomplete or invalid entries recoverable. There is no map, image library or existing visual system; make a complete first version suitable for this task, with an appropriate wider-screen layout too. Ship the interface and self-check it at the three supplied viewport sizes."
+    }
+  ]
+}

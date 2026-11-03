@@ -11,7 +11,7 @@ Build just enough to learn; never confuse a prototype with production code.
 
 1. State the question and decision the experiment must answer.
 2. Reuse existing previews, mocks, design tools, or Storybook before creating new app routes.
-3. For competing interface variants, vary a meaningful primary axis (structure, density, emphasis, or interaction) rather than superficial styling.
+3. For competing interface variants, vary a meaningful primary axis (structure, density, emphasis, or interaction) rather than superficial styling. Use the same realistic content, surrounding context, and [design authority](../../references/design/direction.md) so the comparison tests the actual decision. Do not preserve an incumbent look when the experiment concerns its authorized replacement.
 4. Keep prototypes realistic enough to expose tradeoffs, with plausible data and correct surrounding context.
 5. When necessary, include technical spikes to test feasibility, data behavior, or performance assumptions.
 6. Present alternatives with evidence, limitations, and costs; leave product-direction decisions to the user when consequential.

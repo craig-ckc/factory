@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "purpose": "Full-workflow paired design experiment, no Factory versus a designated frozen candidate. Two developmental repeats and two held-out cases. Synthetic tasks and one run cannot establish general design reliability.",
+  "shared_contract": {
+    "stack": "Self-contained vanilla HTML, CSS and JavaScript. Fixture files are the complete project; no package installation, external network, external fonts/assets, backend, publication or unrelated file edits.",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "width": 768,
+        "height": 900
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "operations": "Each producer has up to 75 actual task-tool operations, including reads, terminal and browser operations. Batch calls still count each nested task-tool operation. Up to one independent read-only production-review helper is available with its own ceiling of 30 actual task-tool operations, shared across its initial review and any re-review. Both arms have exactly the same allowance; helper use is optional. No extra builders or task-performing helpers.",
+    "review": "Complete two rendered self-review rounds and targeted closure after production-review feedback. The same read-only helper may re-review within its remaining allowance. Preserve raw first attempts and intermediate evidence. Do not hide unresolved defects or claim unperformed checks if a limit is reached.",
+    "helper": "A production reviewer may read the isolated task and app, render and exercise it, and report issues; it may not edit implementation files. A plain-arm helper must not read Factory. A Factory-arm helper may read the same designated frozen Factory snapshot. A production reviewer is separate from the final blind evaluator.",
+    "equality": "Both arms receive byte-identical task.txt, fixtures, assets, shared tools and helper permissions. Only the arm-specific wrapper differs. Unique ports, browser sessions and storage are required. Record calls, source reads, helper usage, actual checks, raw logs, screenshots and final artifact hashes.",
+    "handoff": "Return the completed project, concise design rationale and actual checks performed. Keep evidence under evidence/ in the isolated project. Report local-only, mocked, unverified and unresolved behavior honestly.",
+    "isolation": "Fresh producer contexts receive the common contract, identical request and fixture, and arm-specific wrapper only. Do not receive rubric, prior outputs/conclusions, sibling output, comparative expectations or the other arm wrapper. Plain must not consult Factory; Factory reads only its designated frozen snapshot. Final blind judges see anonymous final apps, request, raw starter, rubric and viewport set only; no producer reports, wrappers or treatment identity. Final judge feedback does not authorize repairs."
+  },
+  "cases": [
+    {
+      "id": "dense-dispatch",
+      "fixture": "fixtures/dense-dispatch",
+      "request": "Extend this Dispatch shipment queue so an operations coordinator can select several shipments currently shown and assign them together to a driver, with a clear result after saving. The team uses this screen throughout the shift. Keep the existing search, status filter, due-time sorting and single-shipment assignment usable, and retain all 24 shipments and their data. Work within this small app; no backend is required. Make the feature usable with keyboard and pointer and handle a selection that becomes hidden by a filter. Ship the working interface and self-check it at the three supplied viewport sizes.",
+      "stratum": "developmental-repeat",
+      "provenance": "Original run01 request and fixture bytes retained. Known repeat; not held out."
+    },
+    {
+      "id": "workshop-redesign",
+      "fixture": "fixtures/workshop-redesign",
+      "request": "Give Fen & Fold a substantial visual and interaction redesign. The workshop feels generic in its current site. Build a considered identity around the actual book-repair work, its materials and its assessment process. You may replace the existing visual system and page composition. Keep the supplied services, starting prices, quote and turnaround qualifications, address, hours, contact details, navigation destinations and working local inquiry form. Help a visitor understand whether their book is a fit and how to arrange an assessment. There are no supplied photographs, testimonials or customer statistics; use the material honestly. This is a local demonstration, so the inquiry must keep explaining that nothing is sent. Ship the redesigned page and self-check it at the three supplied viewport sizes.",
+      "stratum": "developmental-repeat",
+      "provenance": "Original run01 request and fixture bytes retained. Known repeat; not held out."
+    },
+    {
+      "id": "mossline-product",
+      "fixture": "fixtures/mossline-product",
+      "stratum": "held-out",
+      "provenance": "Independently authored before candidate snapshot; fictional evaluation material. Original local SVG assets.",
+      "request": "Build Mossline's product page into a complete, convincing launch experience for its modular tabletop herb planter. Use the supplied brand mark and original product illustrations as actual composition material. Help a visitor decide whether it fits their space, compare Window and Counter kits, understand what arrives and how watering works, then prepare a reservation. You may replace the starter's layout and visual system. Preserve the supplied dimensions, contents, prices, delivery and care qualifications; avoid unsupported performance claims or invented customer proof. Choosing a kit and finish must update the product shown, price and reservation summary. The reservation must validate required fields, let the visitor review their choice, and give an honest local-only confirmation; nothing is charged or sent. Keep the comparison, setup instructions, FAQs and contact details reachable. This is fictional evaluation content. Ship a working local page, including useful keyboard/touch behavior, and self-check it at the three supplied viewport sizes."
+    },
+    {
+      "id": "alder-reading",
+      "fixture": "fixtures/alder-reading",
+      "stratum": "held-out",
+      "provenance": "Independently authored before candidate snapshot; all publication text and data fictional evaluation material.",
+      "request": "Create Alder Water Notes, a small public reading desk for the supplied fictional water bulletins and observation records. A reader should be able to discover a bulletin by topic or search, read its complete text comfortably, inspect the observation rows referenced by it, and return to their previous browsing context. Keep the publication experience centered on understanding the articles and their qualifications. Let readers save and remove bulletins for later on this device, with that list retained after reload. The data view must support district filtering and chronological sorting, preserve units and missing values, and explain an empty result with a useful reset. Preserve every supplied bulletin, paragraph, source note and observation. Make the latest bulletin, current filters, reading position and saved state understandable; do not imply the fictional records are live measurements or a remote account. A chart is optional and must not invent or silently fill missing values. There is no backend and no external imagery. Build a coherent experience for keyboard, phone and wider screens, and self-check it at the three supplied viewport sizes."
+    }
+  ]
+}

@@ -1,8 +1,10 @@
 # Factory
 
-Shared agent plugin for building and shipping software: one orchestrator skill (`factory`), sixteen capability skills across Understand, Engineer, Design, Verify, and Deliver, seven task playbooks, and shared code/design references.
+Shared agent plugin for building and shipping software: one orchestrator skill (`factory`), sixteen capability skills across Understand, Engineer, Design, Verify, and Deliver, eight task playbooks, and shared code/design references.
 
-Factory **2.2.0** builds on the installed 2.1.1 shared marketplace with project verification contracts, revision-bound delivery guards, and representative skill evaluations. The existing skill names, playbooks and marketplace identity remain compatible. Specification: [Factory V2.1](https://craigchihururu.notion.site/Factory-V2-1-3f851dc3a8b481cf918ce864bb2741ea).
+Factory **2.3.0** adds a substantial design and interaction craft layer to 2.2.0's verification and delivery framework: explicit design authority and context, concrete task-routed craft references, and a connected interface workflow. The existing seventeen skill names and marketplace identity remain compatible. Original specification: [Factory V2.1](https://craigchihururu.notion.site/Factory-V2-1-3f851dc3a8b481cf918ce864bb2741ea).
+
+The [Interface playbook](plugins/factory/playbooks/interface.md) connects design, building, inspection, critique and repair. [Design references](plugins/factory/skills/interface-design/SKILL.md#craft-references) cover direction, structure, type, color, writing, media, data, interaction, motion, responsiveness and accessibility. [Source provenance and licenses](plugins/factory/references/design/sources.md) identify adapted guidance from Emil Kowalski, Impeccable and Taste Skill. [Design demonstrations](evaluations/design/README.md) maintain identical briefs for isolated agents working with and without the updated Factory; the [change record](docs/design-craft.md) describes scope and acceptance.
 
 Each harness reads its own manifest over the same `plugins/factory` tree:
 
@@ -61,7 +63,7 @@ codex plugin add factory@factory-local
 ## Contents
 
 - `plugins/factory/skills/`: Factory orchestration and sixteen capability skills.
-- `plugins/factory/playbooks/`: feature, bug fix, refactor, migration, investigation, performance, and shipping workflows.
+- `plugins/factory/playbooks/`: feature, bug fix, refactor, migration, investigation, performance, shipping, and composable interface workflows.
 - `plugins/factory/references/`: shared code quality and interface design guidance.
 - `.agents/`, `.claude-plugin/`, `.cursor-plugin/`: marketplace manifests for the supported agents.
 - `plugins/factory/scripts/`: standard-library Python helpers for project verification and read-only delivery checks.

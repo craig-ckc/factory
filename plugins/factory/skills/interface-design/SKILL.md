@@ -1,26 +1,47 @@
 ---
 name: interface-design
-description: Shape user journeys, interaction models, information hierarchy, and design direction before implementation. Use for experience decisions; translating an approved design belongs to Interface Build.
+description: Design product-specific journeys, information architecture, visual direction, and interaction behavior. Use for new interfaces, redesigns, and unresolved experience decisions; production translation belongs to Interface Build.
 ---
 
 # Interface Design
 
-Decide how an interface should work and communicate, not merely how it should look.
+Make deliberate decisions about what people understand, what they can do, and how the experience feels. A coherent workflow and a polished visual language both need an explicit rationale.
 
 ## Approach
 
-1. Ground decisions in the problem, actors, tasks, and existing product.
-2. Map the user journey, navigation, hierarchy, interaction states, and feedback.
-3. Reuse the product's design system, conventions, and domain language.
-4. Consider responsiveness, accessibility, error recovery, and realistic content while shaping the design. Read only relevant shared references: [layout](../../references/design/layout.md), [typography](../../references/design/typography.md), [color](../../references/design/color.md), [accessibility](../../references/design/accessibility.md), [interface writing](../../references/design/interface-writing.md), [motion](../../references/design/motion.md).
-5. Collaborate with Architecture/Implementation where technical constraints affect the experience.
-6. Use [Prototype](../prototype/SKILL.md) to test materially different directions when uncertain; don't generate variants by default.
-7. Explain meaningful tradeoffs rather than elevating personal taste to a requirement.
+1. Establish who arrives, what they need to understand or do, their content and constraints, and their actual use context: first visit or repeated work, time pressure, device, input, and environment. Separate supplied evidence from assumptions.
+2. Inspect the existing rendered product, source components, tokens, content, and relevant interactions. Establish visual authority and whether this task preserves, extends, replaces, or creates a direction using [Direction and context](../../references/design/direction.md). An authorized redesign must not quietly become incumbent-system polish; an extension must not invent a disconnected visual language.
+3. Map the primary and meaningful alternate paths, navigation, hierarchy, disclosure, feedback, and recovery. Define the information that leads and the action it supports. Build the structure from this product's questions, claims, objects, and evidence rather than a familiar page template.
+4. Resolve composition, density, typography, palette, media, and interaction choices together. For foundational or substantial visual work, use [Craft execution](../../references/design/execution.md) to choose an implementable structure, role values, geometry, and state/adaptation decisions. Use appropriate references and explain transferable principles; when composition or interaction remains materially open, compare structurally different approaches through [Prototype](../prototype/SKILL.md). A small settled change needs no concept workshop.
+5. Read the relevant craft references below before settling the affected decisions. Specify responsive and state behavior while shaping the experience, not after the ideal screenshot is finished. Collaborate with Architecture/Implementation where data, platform, or performance constraints affect the design.
+6. Critique a realistic rendered sketch or first implemented slice. Write down the largest actual weaknesses, their visible or behavioral consequences, and the next corrections. Check that hierarchy, content, identity, behavior, and task fit survive beyond the first viewport. Fix structural weaknesses before adding detail. Reasoned visual judgment names a visible consequence and a suitable improvement; it is more than a stylistic preference.
+
+## Craft references
+
+Read by the decision being made, not as a whole-library checklist. Use established project-specific guidance when it is authoritative.
+
+| Decision | Reference |
+| --- | --- |
+| Authority, purpose, product identity, references, design handoff | [Direction and context](../../references/design/direction.md) |
+| Turning a direction into geometry, role tokens, composition and a working slice | [Craft execution](../../references/design/execution.md) |
+| Structure, hierarchy, grouping, rhythm, density | [Layout](../../references/design/layout.md) |
+| Type roles, font character, scale, wrapping, delivery | [Typography](../../references/design/typography.md) |
+| Palette, semantic roles, contrast, themes | [Color](../../references/design/color.md) |
+| Content argument, labels, voice, instructions, recovery | [Interface writing](../../references/design/interface-writing.md) |
+| Imagery, art direction, crops, icons | [Media](../../references/design/media.md) |
+| Charts, tables, units, comparisons, data honesty | [Data visualization](../../references/design/data-visualization.md) |
+| Navigation, forms, controls, disclosure, async states | [Interaction](../../references/design/interaction.md) |
+| Timing, continuity, feedback, interruption, perceived speed | [Motion](../../references/design/motion.md) |
+| Concrete web state, focus, async and motion construction | [Component recipes](../../references/design/component-recipes.md) |
+| Reflow, input modes, localization, zoom | [Responsive behavior](../../references/design/responsive.md) |
+| Semantics, keyboard, focus, assistive technology | [Accessibility](../../references/design/accessibility.md) |
+
+The [Interface playbook](../../playbooks/interface.md) connects direction, building, critique, and verification. [Source provenance](../../references/design/sources.md) explains the practitioner guidance adapted into these references; running or installing upstream skills is not required.
 
 ## Output
 
-A coherent interaction/design direction, states and behavior, and guidance sufficient for Interface Build.
+A concise design handoff: user/context and primary task; authoritative source and preserve/change boundary; content-led hierarchy and composition; visual and interaction decisions with rationale; relevant states and adaptation; evidence and open choices. Record it in the existing issue/specification or task notes. For a local refinement, capture only decisions that change rather than producing a new design document.
 
 ## Finish
 
-A user can understand the intended workflow and the rationale for key decisions.
+A builder can implement the intended experience without inventing foundational decisions. The direction fits the product, explains what leads and why, and has a credible rendered and behavioral verification path.

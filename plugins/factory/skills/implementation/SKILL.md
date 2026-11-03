@@ -11,6 +11,7 @@ Build the agreed behavior as the smallest complete production change.
 
 1. Read the living specification and relevant Codebase Research or Architecture findings.
 2. Use existing components, APIs, types, utilities, and conventions before adding new equivalents.
+   For interface work, follow [Interface Build](../interface-build/SKILL.md) and the resolved design authority: an extension inherits appropriate patterns, while an authorized redesign implements the chosen replacement direction. Reuse of code must not silently override the requested experience.
 3. Keep changes cohesive, with stable public contracts and responsibilities in the layer that owns them.
 4. Implement meaningful success, empty, loading, permission, failure, and transition states when relevant.
 5. Follow the shared [code-quality reference](../../references/code-quality.md) and repository/language guidance.

@@ -26,9 +26,11 @@ Scope establishes the outcome; Review challenges it; Code builds; Verify checks;
 
 Any change that affects visuals or the behavior of a user interface requires [Interface Review](../interface-review/SKILL.md) before completion. Select capabilities from the full effect of the change, not just its task label or playbook. This gate applies to every playbook, including migrations and refactors, and to changes made without editing code. Small changes and reuse of existing components are not exemptions. An image replacement or an animation adjustment still needs review; these examples do not limit the scope of the rule.
 
-Establish the intended experience and affected surfaces before implementation. Use [Interface Design](../interface-design/SKILL.md) when experience decisions are unresolved, and [UI Inspection](../ui-inspection/SKILL.md) to exercise the actual result. Scale review effort to the change without skipping it.
+Establish the intended experience, affected surfaces, and design authority before implementation. Follow the [Interface playbook](../../playbooks/interface.md): identify whether the work preserves, extends, replaces, or creates a direction and select guidance for the actual use context. A small change can inherit settled decisions; a new surface or authorized redesign needs concrete visual and interaction choices. Use [Interface Design](../interface-design/SKILL.md) when experience decisions are unresolved, and [UI Inspection](../ui-inspection/SKILL.md) to exercise the actual result. Scale review effort to the change without skipping it.
 
 Require both visual acceptance and functional verification for the changed result. Inspect the rendered interface in the relevant supported contexts, including behavior over time where affected. Verify that changed assets and dependencies actually work in those contexts; checking a URL or a source diff alone is not enough. Use [Testing](../testing/SKILL.md) for deterministic checks that complement the rendered review.
+
+Visual acceptance includes purpose, hierarchy, composition, product fit, and cohesive craft, alongside accessibility and technical correctness. Use the task-relevant [design references](../interface-design/SKILL.md#craft-references) to make decisions and assess the actual result. Preserving a familiar pattern, adding whitespace, or removing a fashionable device does not by itself establish good design.
 
 Have a reviewer other than the implementer perform Interface Review when delegation is available and authorized. Otherwise perform a separate review pass and disclose that independent review was unavailable. Record the inspected revision, scope, evidence, and PASS/FAIL/INCONCLUSIVE verdict. Resolve introduced defects, including visual defects, and review the affected result again before marking the work complete. Missing evidence is INCONCLUSIVE, not PASS; a successful build or code review does not satisfy this gate.
 
@@ -46,7 +48,7 @@ Read the relevant skill on demand; do not load the whole inventory.
 
 Design and Engineering may iterate together. Discovery, Architecture, Prototype, and Refactoring are conditional capabilities, not mandatory stages. Performance remains a playbook.
 
-Choose one task playbook when useful: [Feature](../../playbooks/feature.md), [Bug Fix](../../playbooks/bug-fix.md), [Refactor](../../playbooks/refactor.md), [Migration](../../playbooks/migration.md), [Investigation](../../playbooks/investigation.md), [Performance](../../playbooks/performance.md), or [Shipping](../../playbooks/shipping.md). Adapt its sequence and proof to the task.
+Choose one task playbook when useful: [Feature](../../playbooks/feature.md), [Bug Fix](../../playbooks/bug-fix.md), [Refactor](../../playbooks/refactor.md), [Migration](../../playbooks/migration.md), [Investigation](../../playbooks/investigation.md), [Performance](../../playbooks/performance.md), or [Shipping](../../playbooks/shipping.md). Compose [Interface work](../../playbooks/interface.md) into work affecting a user-facing experience. Adapt sequence and proof to the task.
 
 ## Records
 
