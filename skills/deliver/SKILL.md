@@ -5,6 +5,8 @@ description: Hand off verified work as a branch, PR, merge, or deployment within
 
 # Deliver
 
+Follow [Factory's communication policy](../factory/SKILL.md#communication): brief updates, actionable interventions, outcome-first reports; keep evidence, exact technical details, and persisted artifacts complete.
+
 Resolve the requested destination from the conversation: local result, branch, PR, merge, or deployment. Preserve that boundary. A branch request is not a merge request. Continue through the authorized work without repeatedly asking for permission already given.
 
 Check that the final content meets the spec, has the applicable verification and review, and has no unresolved material findings. Report missing independent review or runtime evidence rather than inventing acceptance. Bind evidence to the actual head, target, and reviewed diff in the existing task or PR. On resume, refresh live state before acting on a checkpoint.

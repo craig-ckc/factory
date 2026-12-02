@@ -45,4 +45,4 @@ After pushing changes, refresh existing installations (`claude plugin marketplac
 
 ## Maintaining Factory
 
-Edit the skills directly and keep versions aligned in the three plugin manifests. Run checks and evaluations in the local or cloud environment doing the work. Use commits and PRs for rationale, review, and results; this repository contains no separate docs, evaluation suite, scripts, or tests.
+Edit the skills directly and keep versions aligned in the four plugin manifests. Run checks and evaluations in the local or cloud environment doing the work. Use commits and PRs for rationale, review, and results; this repository contains no separate docs, evaluation suite, scripts, or tests.

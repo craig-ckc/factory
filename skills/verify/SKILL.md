@@ -5,6 +5,8 @@ description: Prove a change against the original user outcome through focused ch
 
 # Verify
 
+Follow [Factory's communication policy](../factory/SKILL.md#communication): brief updates, actionable interventions, outcome-first reports; keep evidence, exact technical details, and persisted artifacts complete.
+
 Read the original request and current spec before evaluating the implementation. Identify the actual revision and dirty/untracked content being tested. An inherited report is context, not proof of the current result.
 
 Run the repository's required checks and the cheapest checks that establish the changed behavior. Prefer an existing test or fixture over a second test framework. For a reproducible bug, observe the failure before the fix when feasible, then repeat the same check. Add regression coverage where it protects meaningful behavior. Avoid tests that repeat types, trivial wiring, or implementation details; a visual adjustment may be best proved by before/after captures.

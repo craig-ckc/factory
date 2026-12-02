@@ -5,6 +5,8 @@ description: Shape, build, and inspect interfaces, including approved-design tra
 
 # Design
 
+Follow [Factory's communication policy](../factory/SKILL.md#communication): brief updates, actionable interventions, outcome-first reports; keep evidence, exact technical details, and persisted artifacts complete.
+
 Ground the experience in the user's task, existing product, real content, and supplied design. Reuse the design system. Resolve the interaction model, hierarchy, affected surfaces, and meaningful states before committing to a visual direction. Prototype competing directions only when an unresolved decision warrants it; keep experiments disposable.
 
 When translating an approved design, preserve its intent and inspect the actual source frames, assets, and dimensions. Map them to existing components and tokens. Surface a material conflict with accessibility or technical constraints rather than quietly redesigning it. Wire the real data path where available and identify any remaining mocks.

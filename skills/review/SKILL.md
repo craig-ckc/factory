@@ -5,6 +5,8 @@ description: Challenge a spec or implementation with evidence and bounded indepe
 
 # Review
 
+Follow [Factory's communication policy](../factory/SKILL.md#communication): brief updates, actionable interventions, outcome-first reports; keep evidence, exact technical details, and persisted artifacts complete.
+
 Fix known defects and run relevant checks before requesting review. Identify the goal, excluded scope, spec version or diff base and current content, and available proof. Include untracked files that belong to the change. Reviewers inspect that snapshot read-only; they do not edit, publish, or recruit more reviewers. Hold the reviewed files stable until the pass finishes, or give reviewers isolated snapshots.
 
 Use one independent reviewer by default when available and permitted. For consequential or disputed decisions, a council can supply independent perspectives. Respect explicitly requested members and model/provider settings in the user's instructions or project configuration. Discover actual capabilities instead of hardcoding model IDs. Theo's council uses three providers: if that is requested and unavailable, report the gap; several instances of one model are not a multi-provider council. An ordinary same-provider review remains useful if its limits are disclosed. Without delegation, perform a separate self-review and identify it honestly; a self-review cannot satisfy a required independent gate.
