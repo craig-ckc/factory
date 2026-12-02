@@ -5,7 +5,7 @@ description: Hand off verified work as a branch, PR, merge, or deployment within
 
 # Deliver
 
-Follow [Factory's communication policy](../factory/SKILL.md#communication): brief progress, actionable interventions, concise evidence-backed outcomes; do not replay the work.
+Follow [Factory's communication policy](../factory/SKILL.md#communication): brief updates, actionable interventions, outcome-first reports; keep evidence, exact technical details, and persisted artifacts complete.
 
 Resolve the requested destination from the conversation: local result, branch, PR, merge, or deployment. Preserve that boundary. A branch request is not a merge request. Continue through the authorized work without repeatedly asking for permission already given.
 

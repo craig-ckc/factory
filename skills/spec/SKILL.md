@@ -5,7 +5,7 @@ description: Define or revise a verifiable outcome from a request, repository ev
 
 # Spec
 
-Follow [Factory's communication policy](../factory/SKILL.md#communication): brief progress, actionable interventions, concise evidence-backed outcomes; do not replay the work.
+Follow [Factory's communication policy](../factory/SKILL.md#communication): brief updates, actionable interventions, outcome-first reports; keep evidence, exact technical details, and persisted artifacts complete.
 
 Start with the user's problem and the evidence already available. Trace the affected behavior, callers, contracts, and existing checks. Look up facts yourself; ask the user only for a consequential decision that the request and evidence cannot settle. A clear task can have a paragraph-sized spec.
 

@@ -5,7 +5,7 @@ description: Challenge a spec or implementation with evidence and bounded indepe
 
 # Review
 
-Follow [Factory's communication policy](../factory/SKILL.md#communication): brief progress, actionable interventions, concise evidence-backed outcomes; do not replay the work.
+Follow [Factory's communication policy](../factory/SKILL.md#communication): brief updates, actionable interventions, outcome-first reports; keep evidence, exact technical details, and persisted artifacts complete.
 
 Fix known defects and run relevant checks before requesting review. Identify the goal, excluded scope, spec version or diff base and current content, and available proof. Include untracked files that belong to the change. Reviewers inspect that snapshot read-only; they do not edit, publish, or recruit more reviewers. Hold the reviewed files stable until the pass finishes, or give reviewers isolated snapshots.
 

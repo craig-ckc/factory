@@ -5,7 +5,7 @@ description: Prove a change against the original user outcome through focused ch
 
 # Verify
 
-Follow [Factory's communication policy](../factory/SKILL.md#communication): brief progress, actionable interventions, concise evidence-backed outcomes; do not replay the work.
+Follow [Factory's communication policy](../factory/SKILL.md#communication): brief updates, actionable interventions, outcome-first reports; keep evidence, exact technical details, and persisted artifacts complete.
 
 Read the original request and current spec before evaluating the implementation. Identify the actual revision and dirty/untracked content being tested. An inherited report is context, not proof of the current result.
 

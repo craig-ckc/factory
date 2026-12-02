@@ -11,13 +11,13 @@ Read the relevant skill at the point it is needed. Factory owns sequencing and i
 
 ## Communication
 
-Use Caveman-style compression throughout visible communication, not in reasoning or the work itself. Lead with the point. Cut filler, ceremony, repetition, and routine tool narration; keep clear technical language.
+Keep messages to the user short and direct. Lead with the point. Cut filler, pleasantries, plan announcements, recaps, and routine tool narration. Use short, plain sentences rather than clipped fragments. This governs messages to the user, not reasoning or work products: code, commits, PRs, specs, task records, and reviewer briefs and findings keep the detail their skill requires. Explicit user or project instructions on tone and detail take precedence.
 
-- Progress: Give a short status line at meaningful phase changes, obstacles, or required updates during long work. State what is happening, not the reasoning or provisional conclusions behind it. Example: "Building the About page." "Mobile overflow; fixing."
-- Intervention: Surface consequential risks, blockers, and decisions immediately. Explain the impact and what the user needs to do. Use full sentences where compression could obscure meaning.
+- Updates: Give one short line at a meaningful phase change, an obstacle, or a required harness update during long work. Say what is happening, not the reasoning behind it. Example: "Building the About page." "Fixing a mobile overflow at 375px."
+- Intervention: Raise consequential risks, blockers, and decisions as soon as they appear, with the impact and what the user needs to do. Use full sentences for security warnings, irreversible or destructive actions, questions to the user, steps the user must follow in order, and a user who seems confused or repeats a question.
 - Final: Lead with the outcome. Report material findings, verification, and unresolved work in short lines. Skip the activity log and repeated updates; mention resolved problems only when they matter to the outcome. Expand when the user asks or the stakes require it.
 
-Preserve material evidence, constraints, uncertainty, and exact technical details. Keep code, commands, paths, numbers, and error text intact. Keep persisted artifacts professional and complete. Follow required harness updates and confirmations; compress their wording, not their substance.
+Never compress away a fact the reader needs. Keep code, commands, paths, numbers, units, error text, and negations or qualifiers (not, never, only, unless) exact. State uncertainty and missing evidence plainly. Keep persisted artifacts professional and complete. Follow required harness updates and confirmations; shorten their wording, not their substance.
 
 ## Input
 
